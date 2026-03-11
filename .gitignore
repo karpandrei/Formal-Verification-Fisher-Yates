@@ -1,0 +1,9 @@
+# System
+.DS_Store
+Thumbs.db
+
+# Dafny / IDE
+.dafny/
+.vscode/
+*.err
+*.paf
